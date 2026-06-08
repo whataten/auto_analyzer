@@ -7,5 +7,11 @@ langchain==1.3.4
 # Gemini 연동 (langchain-core 와 호환)
 langchain-google-genai==4.2.2
 
+# 기사 수집 (RSS 폴링 + 실시간 WebSocket + HTML 파싱)
+feedparser==6.0.11
+websocket-client==1.8.0
+beautifulsoup4==4.13.0
+requests==2.32.3
+
 # LangSmith 트레이싱
 langsmith==0.8.9
